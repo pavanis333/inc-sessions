@@ -627,6 +627,188 @@ export const allQuizQuestions = [
     options: ["55 years", "61 years", "65 years", "71 years"],
     correct: 1,
     explanation: "The INC spanned 61 years from its first session in 1885 to the last pre-independence session in 1946."
+  },
+  
+  // Additional 30 questions for comprehensive coverage
+  {
+    question: "Who was elected as the President at the second INC session in 1886?",
+    options: ["W.C. Bannerjee", "Dadabhai Naoroji", "Surendranath Banerjee", "Pherozeshah Mehta"],
+    correct: 1,
+    explanation: "Dadabhai Naoroji presided over the second INC session in Calcutta in 1886, marking the merger with the National Conference."
+  },
+  {
+    question: "Which cultural figure sang 'Vande Mataram' for the first time at the 1896 INC session?",
+    options: ["Bankim Chandra Chatterjee", "Rabindranath Tagore", "Sarojini Naidu", "Aurobindo Ghose"],
+    correct: 1,
+    explanation: "Rabindranath Tagore sang 'Vande Mataram' for the first time at the 1896 Calcutta INC session."
+  },
+  {
+    question: "In which year did the INC formally proclaim the Swadeshi and Boycott movements?",
+    options: ["1903", "1905", "1906", "1907"],
+    correct: 2,
+    explanation: "The 1906 Calcutta session adopted resolutions on Swadeshi, Boycott Movement, and National Education."
+  },
+  {
+    question: "Who presided over the historic Surat session where the split occurred?",
+    options: ["Gopal Krishna Gokhale", "Rash Behari Ghosh", "Lala Lajpat Rai", "Bal Gangadhar Tilak"],
+    correct: 1,
+    explanation: "Rash Behari Ghosh presided over the 1907 Surat session where the INC split into Moderates and Extremists."
+  },
+  {
+    question: "The Indian Councils Act of 1909 introduced separate electorates. Who criticized this at the 1910 INC session?",
+    options: ["Gopal Krishna Gokhale", "M.A. Jinnah", "Madan Mohan Malaviya", "Annie Besant"],
+    correct: 1,
+    explanation: "M.A. Jinnah criticized the separate electorate system at the 1910 Allahabad session."
+  },
+  {
+    question: "What significant constitutional change was made at the 1915 Bombay session?",
+    options: ["Introduction of provincial committees", "Admission of extremist delegates", "Women allowed as members", "Age limit reduced"],
+    correct: 1,
+    explanation: "The Congress constitution was altered at the 1915 Bombay session to admit delegates from the extremist section."
+  },
+  {
+    question: "The Lucknow Pact of 1916 was an agreement between INC and which organization?",
+    options: ["Hindu Mahasabha", "Muslim League", "Sikh League", "Communist Party"],
+    correct: 1,
+    explanation: "The Lucknow Pact was signed between INC and the Muslim League in 1916, achieving Hindu-Muslim unity."
+  },
+  {
+    question: "Annie Besant established the Home Rule League in which year before becoming INC President?",
+    options: ["1915", "1916", "1917", "1918"],
+    correct: 1,
+    explanation: "Annie Besant established the Home Rule League in 1916 and became the first female INC President in 1917."
+  },
+  {
+    question: "The special Bombay session of 1918 was convened to discuss which reforms?",
+    options: ["Morley-Minto Reforms", "Montagu-Chelmsford Reforms", "Simon Commission", "Government of India Act 1935"],
+    correct: 1,
+    explanation: "The 1918 special Bombay session deliberated on the Montagu-Chelmsford Reforms."
+  },
+  {
+    question: "Which movement did the INC support at the 1919 Amritsar session?",
+    options: ["Swadeshi Movement", "Non-Cooperation Movement", "Khilafat Movement", "Civil Disobedience"],
+    correct: 2,
+    explanation: "The INC supported the Khilafat Movement at the 1919 Amritsar session under Motilal Nehru."
+  },
+  {
+    question: "At which session was the Non-Cooperation Movement resolution formally moved by Gandhi?",
+    options: ["1919 Amritsar", "1920 Calcutta (Special)", "1920 Nagpur", "1922 Gaya"],
+    correct: 1,
+    explanation: "The Non-Cooperation Movement resolution was moved by Mahatma Gandhi at the 1920 Calcutta special session."
+  },
+  {
+    question: "The 1920 Nagpur session is significant for INC leaving the organization. Who was this leader?",
+    options: ["Lala Lajpat Rai", "M.A. Jinnah", "C.R. Das", "Subhas Chandra Bose"],
+    correct: 1,
+    explanation: "M.A. Jinnah left the INC at the 1920 Nagpur session after the reorganization on linguistic grounds."
+  },
+  {
+    question: "Who founded the Swaraj Party after the 1922 Gaya session?",
+    options: ["C.R. Das and Motilal Nehru", "Lala Lajpat Rai and Tilak", "Gandhi and Patel", "Nehru and Bose"],
+    correct: 0,
+    explanation: "C.R. Das and Motilal Nehru formed the Swaraj Party after breaking away from INC at the 1922 Gaya session."
+  },
+  {
+    question: "Why is the 1924 Belgaum session historically significant regarding Gandhi?",
+    options: ["He launched Non-Cooperation", "He was arrested", "It was his only presidency", "He met Jinnah"],
+    correct: 2,
+    explanation: "The 1924 Belgaum session is the only INC session presided over by Mahatma Gandhi."
+  },
+  {
+    question: "Sarojini Naidu, who presided in 1925, was also known as the 'Nightingale of India' for her contribution to which field?",
+    options: ["Music", "Poetry", "Painting", "Dance"],
+    correct: 1,
+    explanation: "Sarojini Naidu was a renowned poet known as the 'Nightingale of India' and became the first Indian woman INC President in 1925."
+  },
+  {
+    question: "The 1927 Madras session passed a resolution on Purna Swaraj. This was how many years before the Lahore declaration?",
+    options: ["1 year", "2 years", "3 years", "4 years"],
+    correct: 1,
+    explanation: "The 1927 Madras session passed a resolution on Purna Swaraj, 2 years before the historic 1929 Lahore declaration."
+  },
+  {
+    question: "Which report recommending Dominion status was accepted at the 1928 Calcutta session?",
+    options: ["Simon Report", "Nehru Report", "Butler Report", "Swaraj Report"],
+    correct: 1,
+    explanation: "The Nehru Report recommending Dominion status was accepted at the 1928 Calcutta session under Motilal Nehru."
+  },
+  {
+    question: "The All India Youth Congress was formed at which session?",
+    options: ["1925 Kanpur", "1927 Madras", "1928 Calcutta", "1929 Lahore"],
+    correct: 2,
+    explanation: "The All India Youth Congress was formed at the 1928 Calcutta session to engage younger generations in the independence movement."
+  },
+  {
+    question: "Who was the President when the historic Purna Swaraj resolution was passed in 1929?",
+    options: ["Mahatma Gandhi", "Motilal Nehru", "Jawaharlal Nehru", "Subhas Chandra Bose"],
+    correct: 2,
+    explanation: "Jawaharlal Nehru presided over the historic 1929 Lahore session where the Purna Swaraj resolution was passed."
+  },
+  {
+    question: "January 26 was chosen as Independence Day in 1929. What is this date's significance today?",
+    options: ["Independence Day", "Republic Day", "Gandhi Jayanti", "Constitution Day"],
+    correct: 1,
+    explanation: "January 26, declared as Independence Day in 1929, later became Republic Day when the Constitution was adopted in 1950."
+  },
+  {
+    question: "The Gandhi-Irwin Pact was signed in which year before being endorsed at Karachi session?",
+    options: ["1929", "1930", "1931", "1932"],
+    correct: 2,
+    explanation: "The Gandhi-Irwin Pact was signed in March 1931 and endorsed at the Karachi session in the same year."
+  },
+  {
+    question: "Which session first articulated a vision of Fundamental Rights for independent India?",
+    options: ["1929 Lahore", "1931 Karachi", "1936 Lucknow", "1946 Meerut"],
+    correct: 1,
+    explanation: "The 1931 Karachi session was the first to pass resolutions on Fundamental Rights and National Economic Programme."
+  },
+  {
+    question: "Vallabhbhai Patel, who presided in 1931, later became independent India's first what?",
+    options: ["Prime Minister", "Home Minister", "President", "Chief Justice"],
+    correct: 1,
+    explanation: "Vallabhbhai Patel, INC President in 1931, became independent India's first Home Minister and Deputy Prime Minister."
+  },
+  {
+    question: "The 1934 Bombay session made amendments to the Congress constitution under which President?",
+    options: ["Jawaharlal Nehru", "Rajendra Prasad", "Abul Kalam Azad", "J.B. Kripalani"],
+    correct: 1,
+    explanation: "Rajendra Prasad presided over the 1934 Bombay session where amendments to the Congress constitution were made."
+  },
+  {
+    question: "Jawaharlal Nehru presided over how many INC sessions?",
+    options: ["One", "Two", "Three", "Four"],
+    correct: 2,
+    explanation: "Jawaharlal Nehru presided over three INC sessions: 1929 Lahore, 1936 Lucknow, and 1937 Faizpur."
+  },
+  {
+    question: "The 1937 Faizpur session's choice of a village location symbolized INC's connection to which population?",
+    options: ["Urban elite", "Middle class", "Rural masses", "Industrial workers"],
+    correct: 2,
+    explanation: "The 1937 Faizpur session being held in a village symbolized INC's connection to rural masses and grassroots India."
+  },
+  {
+    question: "Subhas Chandra Bose established the National Planning Committee at which session?",
+    options: ["1936 Lucknow", "1937 Faizpur", "1938 Haripura", "1939 Tripuri"],
+    correct: 2,
+    explanation: "The National Planning Committee was established at the 1938 Haripura session under Subhas Chandra Bose for economic planning."
+  },
+  {
+    question: "Why did Subhas Chandra Bose resign after the 1939 Tripuri session?",
+    options: ["Health issues", "Disputes with Gandhi and others", "Left to join British Army", "Arrested by British"],
+    correct: 1,
+    explanation: "Bose was re-elected at Tripuri but resigned due to disputes with Gandhi and the Congress Working Committee."
+  },
+  {
+    question: "Who took over as President after Bose's resignation at Tripuri?",
+    options: ["Jawaharlal Nehru", "Rajendra Prasad", "Abul Kalam Azad", "Vallabhbhai Patel"],
+    correct: 1,
+    explanation: "Rajendra Prasad took over as President after Subhas Chandra Bose resigned following the 1939 Tripuri session."
+  },
+  {
+    question: "The Forward Bloc was formed by Subhas Chandra Bose in which year?",
+    options: ["1937", "1938", "1939", "1940"],
+    correct: 2,
+    explanation: "Subhas Chandra Bose formed the Forward Bloc in 1939 after resigning from the INC presidency."
   }
 ];
 
